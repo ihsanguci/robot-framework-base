@@ -31,8 +31,6 @@ Get Poduct
     ${response}=     GET On Session    reqres    /products    params=${params_dict}
     Get Single Value From Json And Save To Suite Variable
     ...    ${response.json()}    $.products[0].id    product_id
-    # Log To Console    Response: ${response.content}
-    # Log To Console    message: ${product_id}
     Should Be Equal As Strings    ${response.status_code}    200
 
 Add to chart
